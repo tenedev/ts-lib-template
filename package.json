@@ -70,7 +70,7 @@
     "lint-staged": "^17.7.0",
     "prettier": "^3.10.3",
     "tsdown": "^0.23.10",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   },
   "prettier": "@tenedev/prettier-config",
